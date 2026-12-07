@@ -5,7 +5,7 @@
     "description": "Enterprise-grade digital footprint auditor. Discovers which online services and platforms are associated with a given email address for identity verification, fraud prevention, and corporate security assessments.",
     "version": "1.0.0",
     "buildTag": "latest",
-    "environmentVariables": [],
+    "environmentVariables": {},
     "input": "./INPUT_SCHEMA.json",
     "output": "./output_schema.json",
     "storages": {
